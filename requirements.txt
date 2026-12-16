@@ -1,0 +1,9 @@
+# Backend (you already have these installed)
+crewai
+python-dotenv
+ddgs
+
+# Frontend
+streamlit>=1.50
+pandas>=2.0
+plotly>=5.20
